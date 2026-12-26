@@ -1,4 +1,4 @@
-# Hindi image search with CLIP
+# Cross-Lingual Image Retrieval for Hindi
 
 Type a Hindi sentence and get the photos that match it. CLIP does this well in English and fails in Hindi, so this project trains a small Hindi text encoder that plugs into CLIP's existing image encoder. It trains on a laptop with a 4 GB GPU in 9 to 26 minutes per model.
 

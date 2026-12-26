@@ -1,4 +1,4 @@
-"""Clean the training pairs and cache every frozen CLIP embedding once."""
+"""Filter the Hindi captions and cache the CLIP embeddings."""
 import json
 from concurrent.futures import ThreadPoolExecutor
 
@@ -22,7 +22,7 @@ def clip_text(texts, bs=256):
     return torch.cat(out).numpy()
 
 
-# ---- training pairs
+# training captions
 df = pd.read_csv(ROOT / "data/train/flickr8k_hindi.csv", sep=";", index_col=0)
 stats = {"raw": len(df)}
 df = df.dropna()
@@ -32,12 +32,12 @@ df = df[df.hi.str.split().str.len() >= 3]
 stats["valid_hindi"] = len(df)
 df = df.drop_duplicates("hi").drop_duplicates("en")
 stats["deduplicated"] = len(df)
-# Translation-quality score: English-Hindi similarity from a multilingual sentence encoder.
+# low similarity between the English and Hindi caption = probably a bad translation
 st = SentenceTransformer(STUDENT, device=DEVICE)
 a, b = (st.encode(df[c].tolist(), batch_size=256, normalize_embeddings=True) for c in ("en", "hi"))
 df["sim"] = (a * b).sum(1)
 del st
-# Split by image, so captions of one photo never cross the split.
+# split by image, each photo has up to 5 captions
 imgs = np.random.default_rng(0).permutation(df.img_id.unique())
 val = set(imgs[:len(imgs) // 10])
 df["split"] = ["val" if i in val else "train" for i in df.img_id]
@@ -50,7 +50,7 @@ ctok = CLIPTokenizer.from_pretrained(CLIP)
 ctext = CLIPTextModelWithProjection.from_pretrained(CLIP, dtype=torch.float16).to(DEVICE).eval()
 np.save(CACHE / "train_en_clip.npy", clip_text(df.en.tolist()))
 
-# ---- Crossmodal-3600: human-written captions, used only for testing
+# Crossmodal-3600, test only
 rows = [json.loads(l) for l in open(ROOT / "data/xm3600/captions.jsonl", encoding="utf-8")]
 paths = {p.stem: p for p in (ROOT / "data/xm3600/images").rglob("*.jpg")}
 test = pd.DataFrame([(i, lang, c) for i, r in enumerate(rows) for lang in ("en", "hi", "bn", "te") for c in r[lang]["caption"]],

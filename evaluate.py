@@ -1,4 +1,4 @@
-"""Text-to-image search on Crossmodal-3600, comparing our encoders with two baselines."""
+"""Test all checkpoints and the two baselines on Crossmodal-3600."""
 import json
 
 import pandas as pd
@@ -16,7 +16,7 @@ rows, saved = [], {}
 def score(name, lang, emb, seed=0):
     target = text.img[text.lang == lang].to_numpy()
     r = ranks(emb, images, target)
-    # Captions of one photo are related, so the interval resamples photos, not captions.
+    # resample photos, not captions: one photo has several captions
     hits = pd.Series(r < 10).groupby(target).agg(["sum", "count"]).to_numpy()
     pick = np.random.default_rng(0).integers(0, len(hits), (1000, len(hits)))
     boot = hits[pick].sum(1)

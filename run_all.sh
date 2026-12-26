@@ -1,5 +1,5 @@
 #!/bin/bash
-# Train all versions, one after another. Finished runs are skipped.
+# all 12 runs, skips the ones already done
 PY=${PY:-.venv/Scripts/python}
 for s in 0 1 2; do
     for loss in contrastive distill; do

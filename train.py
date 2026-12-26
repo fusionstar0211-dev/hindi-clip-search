@@ -28,7 +28,7 @@ tok, model = tokenizer(), HindiTextEncoder().to(DEVICE)
 log_scale = nn.Parameter(torch.tensor(20.0, device=DEVICE).log())
 head = [*model.proj.parameters(), log_scale]
 body = [q for q in model.backbone.parameters() if q.requires_grad]
-# The new linear layer starts from random weights, so it gets a higher learning rate.
+# 10x lr for the projection, it starts from random
 opt = torch.optim.AdamW([{"params": body, "lr": a.lr}, {"params": head, "lr": a.lr * 10}], weight_decay=0.01)
 sched = torch.optim.lr_scheduler.OneCycleLR(opt, [a.lr, a.lr * 10], total_steps=a.steps, pct_start=0.1)
 

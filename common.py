@@ -1,4 +1,4 @@
-"""Shared paths, models and metrics."""
+"""Paths, the Hindi encoder and recall."""
 import os
 from pathlib import Path
 
@@ -27,7 +27,7 @@ class HindiTextEncoder(nn.Module):
         super().__init__()
         self.backbone = AutoModel.from_pretrained(STUDENT, dtype=torch.float32)
         self.proj = nn.Linear(self.backbone.config.hidden_size, 512)
-        # The 250k-word embedding table is most of the model; freezing it fits 4 GB.
+        # most of the weights are in this table, training it doesn't fit in 4 GB
         self.backbone.embeddings.word_embeddings.weight.requires_grad = False
 
     def forward(self, input_ids, attention_mask):
@@ -52,7 +52,7 @@ def encode(model, tok, texts, bs=256):
 
 
 def ranks(query, gallery, target):
-    """0-based rank of the correct gallery item for every query."""
+    """Rank of the right image for each query, 0 is best."""
     s = query @ gallery.T
     return (s > s[np.arange(len(s)), target][:, None]).sum(1)
 
