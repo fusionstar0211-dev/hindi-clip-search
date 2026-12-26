@@ -1,0 +1,10 @@
+.venv/
+.hf/
+__pycache__/
+data/
+cache/
+checkpoints/
+results/search.png
+STUDY_GUIDE.md
+PROJECT_LOG.md
+logs/

@@ -1,0 +1,542 @@
+{
+  "existing": {
+    "R@10_by_caption_length": {
+      "1-5 words": [
+        25.9,
+        135
+      ],
+      "6-10 words": [
+        31.2,
+        2701
+      ],
+      "11+ words": [
+        26.3,
+        5667
+      ]
+    },
+    "worst": [
+      {
+        "caption": "सड़क पर खड़ी गाड़ी का दृश्य जहा पृष्ठभूमि में धुंधले घास के मैदान दिखाई दे रहे है .",
+        "rank": 3585,
+        "correct": "data\\xm3600\\images\\131c8077544ca677.jpg",
+        "returned": "data\\xm3600\\images\\516464d0b77b00fd.jpg"
+      },
+      {
+        "caption": "मेज़ पर रखे हुए पिज़्ज़ा का करीबी नज़ारा .",
+        "rank": 3583,
+        "correct": "data\\xm3600\\images\\059bbdbdb843af6a.jpg",
+        "returned": "data\\xm3600\\images\\9964c3d03fc789b3.jpg"
+      },
+      {
+        "caption": "एक सफ़ेद प्लेट में चम्मच और सब्ज़ी का करीबी दृश्य है",
+        "rank": 3555,
+        "correct": "data\\xm3600\\images\\026b5db42693849b.jpg",
+        "returned": "data\\xm3600\\images\\79c39a38e14cbee7.jpg"
+      },
+      {
+        "caption": "सड़क के किनारे खड़ी गाड़ियों का दृश्य जहा पृष्ठभूमि में कई इमारते मौजूद है .",
+        "rank": 3555,
+        "correct": "data\\xm3600\\images\\016bc75fcfc8b2a4.jpg",
+        "returned": "data\\xm3600\\images\\d4eaa49f759440ea.jpg"
+      },
+      {
+        "caption": "जमीन पर खड़ी नए ज़माने की गाड़ी का दृश्य जहा प्रष्टभूमि में कई और गाड़िया मौजूद है .",
+        "rank": 3548,
+        "correct": "data\\xm3600\\images\\b6a901fa89473ab9.jpg",
+        "returned": "data\\xm3600\\images\\1daa883d19ac56a7.jpg"
+      },
+      {
+        "caption": "नुमाइश के घर में लगी खड़ी नए जमाने के गाड़ी का दृश्य जिसे कुछ लोग देख रहे है .",
+        "rank": 3539,
+        "correct": "data\\xm3600\\images\\9d13f51684d8e9ba.jpg",
+        "returned": "data\\xm3600\\images\\4ded985c48c6ceb2.jpg"
+      },
+      {
+        "caption": "सड़क पर एक आधुनिक गाड़ी का दृश्य है और पृष्टभूमि में कई गाड़िया है",
+        "rank": 3530,
+        "correct": "data\\xm3600\\images\\b6a901fa89473ab9.jpg",
+        "returned": "data\\xm3600\\images\\146a017e61c7d073.jpg"
+      },
+      {
+        "caption": "बाहरी प्रदेश में आसमान के नीचे कुछ आधुनिक गाड़ियां कतार में लगी हुई है और पृष्टभूमि में कुछ लोग,कुर्सियां और पेड़ है",
+        "rank": 3509,
+        "correct": "data\\xm3600\\images\\b068d7a221bc89c6.jpg",
+        "returned": "data\\xm3600\\images\\d2c41d3726d42dc1.jpg"
+      },
+      {
+        "caption": "सफ़ेद थाली में कहना और कांटे का करीबी दृश्य .",
+        "rank": 3494,
+        "correct": "data\\xm3600\\images\\dd8960359a54ccb9.jpg",
+        "returned": "data\\xm3600\\images\\9964c3d03fc789b3.jpg"
+      },
+      {
+        "caption": "सड़क पर खड़े नए ज़माने के गाड़ी का करीबी दृश्य .",
+        "rank": 3488,
+        "correct": "data\\xm3600\\images\\82df4bfd56f5eb18.jpg",
+        "returned": "data\\xm3600\\images\\24efca6cbeb4bac1.jpg"
+      },
+      {
+        "caption": "दिन के समय गाड़ियों का दृश्य और पृष्टभूमि में कई सारे पेड़ है.",
+        "rank": 3488,
+        "correct": "data\\xm3600\\images\\d659c7ebafce8858.jpg",
+        "returned": "data\\xm3600\\images\\e10f7135a6ab9b2d.jpg"
+      },
+      {
+        "caption": "सफ़ेद छत के नीचे मौजूद सफ़ेद कपडे वस्त्र पहने बहुत से लोग इखट्टा है",
+        "rank": 3481,
+        "correct": "data\\xm3600\\images\\de8fa347b9c9d874.jpg",
+        "returned": "data\\xm3600\\images\\982fa246ce3dbe93.jpg"
+      },
+      {
+        "caption": "घांस पर खड़ी विंटेज गाड़ियों का नज़ारा जिसके आस पास कुछ लोग भी है",
+        "rank": 3470,
+        "correct": "data\\xm3600\\images\\23180090fe91a4d4.jpg",
+        "returned": "data\\xm3600\\images\\9964c3d03fc789b3.jpg"
+      },
+      {
+        "caption": "सफ़ेद प्लेट पर सलाद का करीबी दृश्य .",
+        "rank": 3468,
+        "correct": "data\\xm3600\\images\\ea4eeca80707dd9a.jpg",
+        "returned": "data\\xm3600\\images\\9964c3d03fc789b3.jpg"
+      },
+      {
+        "caption": "भूरे रंग के मेज़ पर रखे दो कांच के गिलास का दृश्य जिसमे सफ़ेद रंग का रस मौजूद है .",
+        "rank": 3467,
+        "correct": "data\\xm3600\\images\\3a4b31bca6d0df2e.jpg",
+        "returned": "data\\xm3600\\images\\077f634f85c23128.jpg"
+      }
+    ]
+  },
+  "clean_contrastive": {
+    "R@10_by_caption_length": {
+      "1-5 words": [
+        19.3,
+        135
+      ],
+      "6-10 words": [
+        31.8,
+        2701
+      ],
+      "11+ words": [
+        32.7,
+        5667
+      ]
+    },
+    "worst": [
+      {
+        "caption": "गुलाबी कपड़े पर रखे चौकोर कागज़ का दृश्य जिसमे चित्र और अंग्रेजी के कुछ शब्द लिखे हुए है .",
+        "rank": 3495,
+        "correct": "data\\xm3600\\images\\f6a610d42c516765.jpg",
+        "returned": "data\\xm3600\\images\\587cbfadd47c0645.jpg"
+      },
+      {
+        "caption": "जमीन पर खड़े कुछ बचो का हस्ता हुआ दृश्य .",
+        "rank": 3461,
+        "correct": "data\\xm3600\\images\\3bc2b95b280acc81.jpg",
+        "returned": "data\\xm3600\\images\\871551a50c39bf6c.jpg"
+      },
+      {
+        "caption": "सफ़ेद पृष्ठभूमि में लिखे अंग्रेजी के शब्दो का करीबी दृश्य .",
+        "rank": 3458,
+        "correct": "data\\xm3600\\images\\c891b57da316fc45.jpg",
+        "returned": "data\\xm3600\\images\\091e747be8f80c04.jpg"
+      },
+      {
+        "caption": "सफ़ेद पृष्ठभूमि पर अंग्रेजी में लिखे हुए शब्दों का करीबी दृश्य",
+        "rank": 3442,
+        "correct": "data\\xm3600\\images\\c891b57da316fc45.jpg",
+        "returned": "data\\xm3600\\images\\091e747be8f80c04.jpg"
+      },
+      {
+        "caption": "सफ़ेद पन्ने वाली किताब का करीबी नज़ारा",
+        "rank": 3384,
+        "correct": "data\\xm3600\\images\\524bec4688381d06.jpg",
+        "returned": "data\\xm3600\\images\\c2d28b33a1da1c4d.jpg"
+      },
+      {
+        "caption": "एक प्रकार के खिलोने का दृश्य जहाँ पृष्ठभूमि में कुछ सामान दिख रहा है",
+        "rank": 3368,
+        "correct": "data\\xm3600\\images\\f9dc382a579f5758.jpg",
+        "returned": "data\\xm3600\\images\\bb10a4ed62adaa06.jpg"
+      },
+      {
+        "caption": "दिवार पर बने प्राचीन चित्रो का दृश्य .",
+        "rank": 3270,
+        "correct": "data\\xm3600\\images\\3b1e6e65fbd52580.jpg",
+        "returned": "data\\xm3600\\images\\724864ab6e213713.jpg"
+      },
+      {
+        "caption": "एक आधुनिक यंत्र का करीबी नज़ारा",
+        "rank": 3264,
+        "correct": "data\\xm3600\\images\\1b73aad62a517097.jpg",
+        "returned": "data\\xm3600\\images\\dccac0d270ffe9e2.jpg"
+      },
+      {
+        "caption": "एक प्रकार के चित्र का करीबी नज़ारा",
+        "rank": 3254,
+        "correct": "data\\xm3600\\images\\fafed2aae2ee3f5a.jpg",
+        "returned": "data\\xm3600\\images\\75d98387edbe3cc0.jpg"
+      },
+      {
+        "caption": "चार लोग एक जगह पर इखट्टा हुए है और पृष्टभूमि में हरे रंग की दीवार के सामने कुर्सियों का धुंधला नज़ारा है",
+        "rank": 3236,
+        "correct": "data\\xm3600\\images\\b0a627cc3f707527.jpg",
+        "returned": "data\\xm3600\\images\\f6ccf2c817b99845.jpg"
+      },
+      {
+        "caption": "मेज़ पर रखे एक प्रकार के आधुनिक यंत्र का करीबी दृश्य .",
+        "rank": 3199,
+        "correct": "data\\xm3600\\images\\1b73aad62a517097.jpg",
+        "returned": "data\\xm3600\\images\\69f484dc518d1d0a.jpg"
+      },
+      {
+        "caption": "सफ़ेद पृष्ठभूमि में रखे नीले रंग के कीचेन का नज़ारा",
+        "rank": 3162,
+        "correct": "data\\xm3600\\images\\e58d752f5aa59783.jpg",
+        "returned": "data\\xm3600\\images\\091e747be8f80c04.jpg"
+      },
+      {
+        "caption": "एक प्राचीन समय की दीवार पर बानी मनुष्य की रचना का नज़ारा",
+        "rank": 3130,
+        "correct": "data\\xm3600\\images\\3b1e6e65fbd52580.jpg",
+        "returned": "data\\xm3600\\images\\e4ce2158d425e417.jpg"
+      },
+      {
+        "caption": "एक शेल्फ में मौजूद कुछ वस्तुओं का करीबी दृश्य।",
+        "rank": 3087,
+        "correct": "data\\xm3600\\images\\c8889435b837675b.jpg",
+        "returned": "data\\xm3600\\images\\aea5d5a4d2e2333b.jpg"
+      },
+      {
+        "caption": "काले पृष्ठभूमि में चंडी के मोती के गुच्छे का करीबी नज़ारा",
+        "rank": 3065,
+        "correct": "data\\xm3600\\images\\cfb5cf25961d6083.jpg",
+        "returned": "data\\xm3600\\images\\f370d37c9c784ddf.jpg"
+      }
+    ]
+  },
+  "clean_distill": {
+    "R@10_by_caption_length": {
+      "1-5 words": [
+        19.3,
+        135
+      ],
+      "6-10 words": [
+        20.1,
+        2701
+      ],
+      "11+ words": [
+        21.2,
+        5667
+      ]
+    },
+    "worst": [
+      {
+        "caption": "एक आधुनिक यंत्र का करीबी नज़ारा",
+        "rank": 3599,
+        "correct": "data\\xm3600\\images\\e6e2a19ec8d73880.jpg",
+        "returned": "data\\xm3600\\images\\fe1f93ff4763fe6a.jpg"
+      },
+      {
+        "caption": "एक प्रकार के इलेक्ट्रॉनिक वस्तु का करीबी दृश्य",
+        "rank": 3595,
+        "correct": "data\\xm3600\\images\\e6e2a19ec8d73880.jpg",
+        "returned": "data\\xm3600\\images\\8c9f396d95e83f39.jpg"
+      },
+      {
+        "caption": "नीले रंग के पृष्ठभूमि में खाने की वस्तु का करीबी दृश्य",
+        "rank": 3590,
+        "correct": "data\\xm3600\\images\\fa1d5d16b3c3323e.jpg",
+        "returned": "data\\xm3600\\images\\56914983b7777be2.jpg"
+      },
+      {
+        "caption": "आधुनिक कंप्यूटर यंत्र का करीबी नज़ारा",
+        "rank": 3585,
+        "correct": "data\\xm3600\\images\\77851e03060f5c9e.jpg",
+        "returned": "data\\xm3600\\images\\94e5bd97f14cdee4.jpg"
+      },
+      {
+        "caption": "भूरे मेज़ पर रखे कुंजी श्रणखला का करीबी दृश्य .",
+        "rank": 3574,
+        "correct": "data\\xm3600\\images\\2cebeb05d5c50af4.jpg",
+        "returned": "data\\xm3600\\images\\4fd0e48966ed1ddd.jpg"
+      },
+      {
+        "caption": "भूरे रंग के मेज़ पर कुंजी श्रृंखला है",
+        "rank": 3563,
+        "correct": "data\\xm3600\\images\\2cebeb05d5c50af4.jpg",
+        "returned": "data\\xm3600\\images\\60a28402f4388a73.jpg"
+      },
+      {
+        "caption": "मेज़ पर रखे एक प्रकार के आधुनिक यंत्र का करीबी दृश्य .",
+        "rank": 3531,
+        "correct": "data\\xm3600\\images\\1b73aad62a517097.jpg",
+        "returned": "data\\xm3600\\images\\4fd0e48966ed1ddd.jpg"
+      },
+      {
+        "caption": "सफ़ेद पन्ने वाली किताब का करीबी नज़ारा",
+        "rank": 3501,
+        "correct": "data\\xm3600\\images\\524bec4688381d06.jpg",
+        "returned": "data\\xm3600\\images\\1210ad4fd65b252a.jpg"
+      },
+      {
+        "caption": "बैंगनी पृष्ठभूमि में एक प्रकार के कंप्यूटर के यंत्र का करीबी दृश्य .",
+        "rank": 3491,
+        "correct": "data\\xm3600\\images\\77851e03060f5c9e.jpg",
+        "returned": "data\\xm3600\\images\\04d99f31fa5f4602.jpg"
+      },
+      {
+        "caption": "भूरे रंग के मेज़ पर मौजूद हार्ड डिस्क ड्राइव का करीबी दृश्य .",
+        "rank": 3487,
+        "correct": "data\\xm3600\\images\\c9a67a0ef6731f1b.jpg",
+        "returned": "data\\xm3600\\images\\d713f0c4a2d36acc.jpg"
+      },
+      {
+        "caption": "भूरे मेज़ पर रखे बिजली के उपकरणों का करीबी दृश्य .",
+        "rank": 3486,
+        "correct": "data\\xm3600\\images\\372757159a192af6.jpg",
+        "returned": "data\\xm3600\\images\\84c09e977a783b8a.jpg"
+      },
+      {
+        "caption": "सफ़ेद पुस्तहबूमी रखे मास का नज़ारा",
+        "rank": 3484,
+        "correct": "data\\xm3600\\images\\12dff43294d08f2c.jpg",
+        "returned": "data\\xm3600\\images\\091e747be8f80c04.jpg"
+      },
+      {
+        "caption": "काले कपडे पर रखे फ्राइज का करीबी नज़ारा",
+        "rank": 3482,
+        "correct": "data\\xm3600\\images\\4b8f015c907f87f5.jpg",
+        "returned": "data\\xm3600\\images\\e6b8a2279c09a31b.jpg"
+      },
+      {
+        "caption": "सफ़ेद थाली में कहना और कांटे का करीबी दृश्य .",
+        "rank": 3480,
+        "correct": "data\\xm3600\\images\\dd8960359a54ccb9.jpg",
+        "returned": "data\\xm3600\\images\\1210ad4fd65b252a.jpg"
+      },
+      {
+        "caption": "सफ़ेद बर्तन में मौजूद खाने की रसदार वस्तु का करीबी दृश्य जिसमे टमाटर का एक टुकड़ा भी मौजूद है .",
+        "rank": 3475,
+        "correct": "data\\xm3600\\images\\1272bef04f1d0bf9.jpg",
+        "returned": "data\\xm3600\\images\\4fd0e48966ed1ddd.jpg"
+      }
+    ]
+  },
+  "raw_contrastive": {
+    "R@10_by_caption_length": {
+      "1-5 words": [
+        26.7,
+        135
+      ],
+      "6-10 words": [
+        29.8,
+        2701
+      ],
+      "11+ words": [
+        30.8,
+        5667
+      ]
+    },
+    "worst": [
+      {
+        "caption": "जमीन पर खड़े कुछ बचो का हस्ता हुआ दृश्य .",
+        "rank": 3485,
+        "correct": "data\\xm3600\\images\\3bc2b95b280acc81.jpg",
+        "returned": "data\\xm3600\\images\\d3980ee80afa4153.jpg"
+      },
+      {
+        "caption": "सफ़ेद पृष्ठभूमि में लिखे अंग्रेजी के शब्दो का करीबी दृश्य .",
+        "rank": 3470,
+        "correct": "data\\xm3600\\images\\c891b57da316fc45.jpg",
+        "returned": "data\\xm3600\\images\\769aa1e453ae265e.jpg"
+      },
+      {
+        "caption": "काले पृष्ठभूमि में चंडी के मोती के गुच्छे का करीबी नज़ारा",
+        "rank": 3464,
+        "correct": "data\\xm3600\\images\\cfb5cf25961d6083.jpg",
+        "returned": "data\\xm3600\\images\\f370d37c9c784ddf.jpg"
+      },
+      {
+        "caption": "सफ़ेद पृष्ठभूमि पर अंग्रेजी में लिखे हुए शब्दों का करीबी दृश्य",
+        "rank": 3458,
+        "correct": "data\\xm3600\\images\\c891b57da316fc45.jpg",
+        "returned": "data\\xm3600\\images\\091e747be8f80c04.jpg"
+      },
+      {
+        "caption": "गुलाबी कपड़े पर रखे चौकोर कागज़ का दृश्य जिसमे चित्र और अंग्रेजी के कुछ शब्द लिखे हुए है .",
+        "rank": 3435,
+        "correct": "data\\xm3600\\images\\f6a610d42c516765.jpg",
+        "returned": "data\\xm3600\\images\\587cbfadd47c0645.jpg"
+      },
+      {
+        "caption": "एक प्रकार के खिलोने का दृश्य जहाँ पृष्ठभूमि में कुछ सामान दिख रहा है",
+        "rank": 3376,
+        "correct": "data\\xm3600\\images\\f9dc382a579f5758.jpg",
+        "returned": "data\\xm3600\\images\\bb10a4ed62adaa06.jpg"
+      },
+      {
+        "caption": "हाथ में छड़ी पकड़े लकड़ी के जैसे दिखने वाले खिलौने का करीबी दृश्य जहा पृष्ठभूमि में धुंधला आधुनिक यंत्र दिखाई दे रहा है .",
+        "rank": 3362,
+        "correct": "data\\xm3600\\images\\e16c43fc5ae6c433.jpg",
+        "returned": "data\\xm3600\\images\\a69e3fb94375e161.jpg"
+      },
+      {
+        "caption": "दिवार पर बने प्राचीन चित्रो का दृश्य .",
+        "rank": 3325,
+        "correct": "data\\xm3600\\images\\3b1e6e65fbd52580.jpg",
+        "returned": "data\\xm3600\\images\\25ffd901a9b89185.jpg"
+      },
+      {
+        "caption": "एक आधुनिक यंत्र का करीबी नज़ारा",
+        "rank": 3295,
+        "correct": "data\\xm3600\\images\\1b73aad62a517097.jpg",
+        "returned": "data\\xm3600\\images\\3f268ccfd399a8ff.jpg"
+      },
+      {
+        "caption": "एक प्रकार की पीले रंग की स्टीकर का नज़ारा",
+        "rank": 3292,
+        "correct": "data\\xm3600\\images\\ce832ef0e7374aa7.jpg",
+        "returned": "data\\xm3600\\images\\b2cc92350f0ba030.jpg"
+      },
+      {
+        "caption": "मेज़ पर रखे एक प्रकार के आधुनिक यंत्र का करीबी दृश्य .",
+        "rank": 3245,
+        "correct": "data\\xm3600\\images\\1b73aad62a517097.jpg",
+        "returned": "data\\xm3600\\images\\8633773674a709f3.jpg"
+      },
+      {
+        "caption": "नए जमाने के मीनार का दृश्य .",
+        "rank": 3216,
+        "correct": "data\\xm3600\\images\\3edd6e3b2b30f57e.jpg",
+        "returned": "data\\xm3600\\images\\b5efaee3659f8ac6.jpg"
+      },
+      {
+        "caption": "सफ़ेद पन्ने वाली किताब का करीबी नज़ारा",
+        "rank": 3182,
+        "correct": "data\\xm3600\\images\\524bec4688381d06.jpg",
+        "returned": "data\\xm3600\\images\\c2d28b33a1da1c4d.jpg"
+      },
+      {
+        "caption": "भूरे रंग के पृष्ठभूमि में मौजूद वस्तु का करीबी नज़ारा",
+        "rank": 3179,
+        "correct": "data\\xm3600\\images\\b97fcc4189592277.jpg",
+        "returned": "data\\xm3600\\images\\82731f44be027601.jpg"
+      },
+      {
+        "caption": "काले पृष्ठभूमि में रखे झींगों का नज़ारा",
+        "rank": 3149,
+        "correct": "data\\xm3600\\images\\258e8069090d8ebb.jpg",
+        "returned": "data\\xm3600\\images\\f370d37c9c784ddf.jpg"
+      }
+    ]
+  },
+  "raw_distill": {
+    "R@10_by_caption_length": {
+      "1-5 words": [
+        20.0,
+        135
+      ],
+      "6-10 words": [
+        17.1,
+        2701
+      ],
+      "11+ words": [
+        19.5,
+        5667
+      ]
+    },
+    "worst": [
+      {
+        "caption": "एक आधुनिक यंत्र का करीबी नज़ारा",
+        "rank": 3600,
+        "correct": "data\\xm3600\\images\\e6e2a19ec8d73880.jpg",
+        "returned": "data\\xm3600\\images\\fe1f93ff4763fe6a.jpg"
+      },
+      {
+        "caption": "एक प्रकार के इलेक्ट्रॉनिक वस्तु का करीबी दृश्य",
+        "rank": 3599,
+        "correct": "data\\xm3600\\images\\e6e2a19ec8d73880.jpg",
+        "returned": "data\\xm3600\\images\\fe1f93ff4763fe6a.jpg"
+      },
+      {
+        "caption": "आधुनिक कंप्यूटर यंत्र का करीबी नज़ारा",
+        "rank": 3592,
+        "correct": "data\\xm3600\\images\\77851e03060f5c9e.jpg",
+        "returned": "data\\xm3600\\images\\fe1f93ff4763fe6a.jpg"
+      },
+      {
+        "caption": "सफ़ेद बर्तन में मौजूद खाने की रसदार वस्तु का करीबी दृश्य जिसमे टमाटर का एक टुकड़ा भी मौजूद है .",
+        "rank": 3589,
+        "correct": "data\\xm3600\\images\\1272bef04f1d0bf9.jpg",
+        "returned": "data\\xm3600\\images\\fe1f93ff4763fe6a.jpg"
+      },
+      {
+        "caption": "नीले रंग के पृष्ठभूमि में खाने की वस्तु का करीबी दृश्य",
+        "rank": 3589,
+        "correct": "data\\xm3600\\images\\fa1d5d16b3c3323e.jpg",
+        "returned": "data\\xm3600\\images\\72876311caf60e11.jpg"
+      },
+      {
+        "caption": "भूरे मेज़ पर रखे कुंजी श्रणखला का करीबी दृश्य .",
+        "rank": 3543,
+        "correct": "data\\xm3600\\images\\2cebeb05d5c50af4.jpg",
+        "returned": "data\\xm3600\\images\\4fd0e48966ed1ddd.jpg"
+      },
+      {
+        "caption": "भूरे मेज़ पर रखे बिजली के उपकरणों का करीबी दृश्य .",
+        "rank": 3537,
+        "correct": "data\\xm3600\\images\\372757159a192af6.jpg",
+        "returned": "data\\xm3600\\images\\84c09e977a783b8a.jpg"
+      },
+      {
+        "caption": "भूरे रंग के मेज़ पर मौजूद हार्ड डिस्क ड्राइव का करीबी दृश्य .",
+        "rank": 3533,
+        "correct": "data\\xm3600\\images\\c9a67a0ef6731f1b.jpg",
+        "returned": "data\\xm3600\\images\\84c09e977a783b8a.jpg"
+      },
+      {
+        "caption": "सफ़ेद पन्ने वाली किताब का करीबी नज़ारा",
+        "rank": 3523,
+        "correct": "data\\xm3600\\images\\524bec4688381d06.jpg",
+        "returned": "data\\xm3600\\images\\fe1f93ff4763fe6a.jpg"
+      },
+      {
+        "caption": "मेज़ पर रखे एक प्रकार के आधुनिक यंत्र का करीबी दृश्य .",
+        "rank": 3514,
+        "correct": "data\\xm3600\\images\\1b73aad62a517097.jpg",
+        "returned": "data\\xm3600\\images\\4fd0e48966ed1ddd.jpg"
+      },
+      {
+        "caption": "बैंगनी पृष्ठभूमि में एक प्रकार के कंप्यूटर के यंत्र का करीबी दृश्य .",
+        "rank": 3507,
+        "correct": "data\\xm3600\\images\\77851e03060f5c9e.jpg",
+        "returned": "data\\xm3600\\images\\04d99f31fa5f4602.jpg"
+      },
+      {
+        "caption": "भूरे रंग के मेज़ पर कुंजी श्रृंखला है",
+        "rank": 3503,
+        "correct": "data\\xm3600\\images\\2cebeb05d5c50af4.jpg",
+        "returned": "data\\xm3600\\images\\4fd0e48966ed1ddd.jpg"
+      },
+      {
+        "caption": "भीं प्रकार के आधुनिक यंत्र का करीबी नज़ारा",
+        "rank": 3484,
+        "correct": "data\\xm3600\\images\\4f67570c88634d15.jpg",
+        "returned": "data\\xm3600\\images\\fe1f93ff4763fe6a.jpg"
+      },
+      {
+        "caption": "चीनी स्नैक्स और सौस का करीबी नज़ारा",
+        "rank": 3468,
+        "correct": "data\\xm3600\\images\\e4746e7f86c136e1.jpg",
+        "returned": "data\\xm3600\\images\\fe1f93ff4763fe6a.jpg"
+      },
+      {
+        "caption": "सफ़ेद थाली में कहना और कांटे का करीबी दृश्य .",
+        "rank": 3456,
+        "correct": "data\\xm3600\\images\\dd8960359a54ccb9.jpg",
+        "returned": "data\\xm3600\\images\\ca78918495f0ca06.jpg"
+      }
+    ]
+  }
+}
